@@ -1,0 +1,221 @@
+```html
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analyse: Szene 7 - Der gute Mensch von Sezuan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --bg-creme: #fcfaf5;
+            --text-main: #2c3e50;
+            --accent-red: #8b0000;
+            --accent-blue: #34495e;
+            --font-serif: 'Playfair Display', serif;
+            --font-sans: 'Roboto', sans-serif;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            background-color: #d1d5db;
+            display: grid;
+            gap: 30px;
+            place-items: center;
+            padding: 40px 0;
+        }
+
+        .slide-container {
+            width: 1280px;
+            height: 720px;
+            background-color: var(--bg-creme);
+            color: var(--text-main);
+            font-family: var(--font-sans);
+            overflow: hidden;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            padding: 60px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            border: 1px solid #e5e7eb;
+        }
+
+        .slide-title {
+            font-family: var(--font-serif);
+            font-size: 44px;
+            color: var(--accent-blue);
+            margin-bottom: 30px;
+            border-bottom: 3px solid var(--accent-red);
+            padding-bottom: 10px;
+            width: fit-content;
+            z-index: 1;
+        }
+
+        .content-area {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            z-index: 1;
+            width: 100%;
+        }
+
+        .title-layout { text-align: center; justify-content: center; height: 100%; display: flex; flex-direction: column; }
+        .title-layout h1 { font-family: var(--font-serif); font-size: 85px; color: var(--accent-red); margin-bottom: 10px; }
+        .title-layout p { font-size: 28px; color: var(--accent-blue); margin-bottom: 40px; }
+        .authors { font-size: 22px; font-weight: 300; color: #4b5563; }
+
+        .bullet-list { list-style: none; }
+        .bullet-list li { margin-bottom: 18px; font-size: 24px; position: relative; padding-left: 45px; line-height: 1.4; }
+        .bullet-list li i { color: var(--accent-red); position: absolute; left: 0; top: 5px; font-size: 22px; }
+
+        .tiled-content { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; width: 100%; }
+        .tile { background: white; padding: 30px; border-radius: 12px; border-top: 5px solid var(--accent-red); box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+        
+        /* Table Style */
+        .table-container { width: 100%; overflow-x: auto; margin-top: 10px; }
+        table { width: 100%; border-collapse: collapse; background: white; border-radius: 8px; overflow: hidden; }
+        th { background: var(--accent-blue); color: white; padding: 15px; text-align: left; font-family: var(--font-serif); font-size: 20px; }
+        td { padding: 15px; border-bottom: 1px solid #eee; font-size: 18px; vertical-align: top; line-height: 1.4; }
+        .line-num { font-weight: bold; color: var(--accent-red); white-space: nowrap; }
+
+        .highlight-box {
+            background: #fff5f5;
+            padding: 20px;
+            border-left: 5px solid var(--accent-red);
+            margin-top: 20px;
+            font-size: 22px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Slide 1: Title -->
+<div class="slide-container">
+    <div class="title-layout">
+        <h1>Szene 7</h1>
+        <p>Bertolt Brecht: Der gute Mensch von Sezuan</p>
+        <div class="authors">Von Tamu, Tim, Damian und Joel</div>
+    </div>
+</div>
+
+<!-- Slide 2: Inhaltsverzeichnis -->
+<div class="slide-container">
+    <h2 class="slide-title">Inhaltsverzeichnis</h2>
+    <div class="content-area" style="justify-content: center;">
+        <div class="tiled-content">
+            <div class="tile">
+                <div class="icon"><i class="fa-solid fa-file-lines"></i></div>
+                <h3>Zusammenfassung</h3>
+                <p>Kompakte Darstellung der wichtigsten Ereignisse und Wendepunkte.</p>
+            </div>
+            <div class="tile">
+                <div class="icon"><i class="fa-solid fa-table-list"></i></div>
+                <h3>Konkurrenz-Analyse</h3>
+                <p>Detaillierte Tabelle mit Belegen, Orten und Zeilenangaben.</p>
+            </div>
+            <div class="tile">
+                <div class="icon"><i class="fa-solid fa-brain"></i></div>
+                <h3>Erklärung</h3>
+                <p>Systemzwang und die Metamorphose zum "Tiger".</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 3: Zusammenfassung der Szene -->
+<div class="slide-container">
+    <h2 class="slide-title">Zusammenfassung der Szene 7</h2>
+    <div class="content-area">
+        <div class="bullet-list">
+            <ul>
+                <li><i class="fa-solid fa-location-dot"></i> <strong>Ort:</strong> Der Hof hinter Shen Tes Laden / Shu Fus Häuser.</li>
+                <li><i class="fa-solid fa-money-bill"></i> <strong>Pakt mit dem Kapital:</strong> Shu Fu übergibt Shen Te einen Scheck (10.000 Silberdollar), um ihre Gunst zu gewinnen.</li>
+                <li><i class="fa-solid fa-heart-pulse"></i> <strong>Emotionale Wende:</strong> Entdeckung der Schwangerschaft verändert Shen Tes Perspektive radikal.</li>
+                <li><i class="fa-solid fa-shield-cat"></i> <strong>Der Tiger-Entschluss:</strong> Angesichts der Armut (hungerndes Kind) erkennt Shen Te, dass Güte ihr Kind nicht schützen kann.</li>
+                <li><i class="fa-solid fa-industry"></i> <strong>Strukturwandel:</strong> Gründung einer Fabrik als Shui Ta, um ökonomische Sicherheit zu erzwingen.</li>
+            </ul>
+        </div>
+        <div class="highlight-box">
+            "Um meinen Sohn zu retten, werde ich zum Tiger." - Shen Tes Motivation für den dauerhaften Wechsel zu Shui Ta.
+        </div>
+    </div>
+</div>
+
+<!-- Slide 4: Kapitalistische Konkurrenz (Tabelle) -->
+<div class="slide-container">
+    <h2 class="slide-title">Kapitalistische Konkurrenz</h2>
+    <div class="content-area">
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Wann / Zeile</th>
+                        <th>Wo</th>
+                        <th>Wer / Was</th>
+                        <th>Erklärung / Mechanismus</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="line-num">Beginn / ca. Z. 1-50</td>
+                        <td>Hof hinter dem Laden</td>
+                        <td><strong>Shu Fu (Barbier)</strong><br>Blankoscheck</td>
+                        <td>Kapital wird als Mittel zur sozialen Konkurrenz genutzt. Shu Fu verdrängt andere Bewerber durch schiere Finanzkraft.</td>
+                    </tr>
+                    <tr>
+                        <td class="line-num">Mitte / ca. Z. 110-140</td>
+                        <td>Vor dem Laden</td>
+                        <td><strong>Shui Ta / Familie</strong><br>Tabakballen</td>
+                        <td>Konkurrenz um Rohstoffe: Shui Ta eignet sich den Besitz der Familie als Startkapital für die Fabrikation an.</td>
+                    </tr>
+                    <tr>
+                        <td class="line-num">Ende / ca. Z. 180-210</td>
+                        <td>Hütten des Barbiers</td>
+                        <td><strong>Shui Ta / Arbeitslose</strong><br>Fabrikgründung</td>
+                        <td>Konkurrenz am Arbeitsmarkt: Ausbeutung der Notlage der Arbeitslosen, um maximale Produktivität zu erzwingen.</td>
+                    </tr>
+                    <tr>
+                        <td class="line-num">Gesamte Szene</td>
+                        <td>Gedankenebene</td>
+                        <td><strong>Existenzkampf</strong><br>Tiger-Metapher</td>
+                        <td>Die Welt als Raubtier-System: Wer nicht selbst zum Tiger wird (konkurrenzfähig ist), wird gefressen.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 5: Wie man das erklären kann -->
+<div class="slide-container">
+    <h2 class="slide-title">Erklärung des Systemzwangs</h2>
+    <div class="content-area">
+        <div class="bullet-list">
+            <ul>
+                <li><i class="fa-solid fa-gears"></i> <strong>Strukturelle Gewalt:</strong> Der Kapitalismus lässt keinen Raum für individuelle Güte, wenn man überleben will.</li>
+                <li><i class="fa-solid fa-arrows-split-up"></i> <strong>Spaltung:</strong> Die Trennung in Shen Te (Moral) und Shui Ta (Ökonomie) ist die einzige Reaktion auf die Konkurrenz.</li>
+                <li><i class="fa-solid fa-child"></i> <strong>Mutation der Liebe:</strong> Sogar die Liebe zum Kind wird im System zum Grund für Grausamkeit (Fabrikarbeit).</li>
+                <li><i class="fa-solid fa-gavel"></i> <strong>Brechts Intention:</strong> Nicht der Mensch ist das Problem, sondern die Verhältnisse. Diese müssen geändert werden.</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 6: Abschluss -->
+<div class="slide-container">
+    <div class="title-layout">
+        <h1>Vielen Dank!</h1>
+        <p>Noch Fragen zur Analyse?</p>
+        <div class="authors">Tamu, Tim, Damian und Joel</div>
+    </div>
+</div>
+
+</body>
+</html>
+
+```
